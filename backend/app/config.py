@@ -27,12 +27,6 @@ class Settings(BaseSettings):
     model_path: Path = BACKEND_DIR / "app" / "ml" / "model.pt"
     labels_path: Path = BACKEND_DIR / "app" / "ml" / "labels.json"
 
-    cors_origins: list[str] = [
-        "http://localhost:8081",
-        "http://localhost:19006",
-        "http://192.168.0.182:8081",
-        "http://192.168.0.182:19006",
-    ]
 
     class Config:
         env_file = ".env"
