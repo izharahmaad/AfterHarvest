@@ -148,6 +148,7 @@ const FIELDS: Array<{
     icon: 'time-outline',
   },
 ];
+
 function parseDecimal(value: string): number | null {
   const normalized = value.trim().replace(',', '.');
 
