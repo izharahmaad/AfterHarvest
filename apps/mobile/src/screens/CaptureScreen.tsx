@@ -148,7 +148,6 @@ const FIELDS: Array<{
     icon: 'time-outline',
   },
 ];
-
 function parseDecimal(value: string): number | null {
   const normalized = value.trim().replace(',', '.');
 
@@ -160,7 +159,6 @@ function parseDecimal(value: string): number | null {
 
   return Number.isFinite(parsed) ? parsed : null;
 }
-
 function validateImage(
   image: ImagePicker.ImagePickerAsset,
 ): string | null {
