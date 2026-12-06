@@ -30,7 +30,6 @@ type Props = {
   onResult: (result: Assessment) => void;
   onBack?: () => void;
 };
-
 type IconName = React.ComponentProps<typeof Ionicons>['name'];
 
 type NumericField = 'temperature' | 'humidity' | 'days';
