@@ -13,6 +13,7 @@ from backend.app.database import Base, engine
 async def lifespan(app: FastAPI):
     Base.metadata.create_all(bind=engine)
 
+
     print("Backend started in demo mode.")
 
 
