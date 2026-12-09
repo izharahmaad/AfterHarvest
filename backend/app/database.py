@@ -11,6 +11,7 @@ engine = create_engine(
     if settings.database_url.startswith("sqlite")
     else {},
 )
+
 SessionLocal = sessionmaker(
     autocommit=False,
     autoflush=False,
