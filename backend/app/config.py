@@ -4,6 +4,7 @@ from pydantic_settings import BaseSettings
 
 BACKEND_DIR = Path(__file__).resolve().parents[1]
 
+
 class Settings(BaseSettings):
     app_name: str = "AfterHarvest API"
     environment: str = "development"
@@ -11,6 +12,8 @@ class Settings(BaseSettings):
     database_url: str = (
         f"sqlite:///{BACKEND_DIR / 'afterharvest.db'}"
     )
+
+
 
     upload_dir: Path = BACKEND_DIR / "uploads"
     max_upload_bytes: int = 5 * 1024 * 1024
