@@ -14,7 +14,6 @@ class Settings(BaseSettings):
     )
 
 
-
     upload_dir: Path = BACKEND_DIR / "uploads"
     max_upload_bytes: int = 5 * 1024 * 1024
 
