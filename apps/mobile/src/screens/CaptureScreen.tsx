@@ -53,6 +53,7 @@ type StoragePreset = {
   icon: IconName;
 };
 
+
 const MAX_IMAGE_BYTES = 5 * 1024 * 1024;
 const MAX_IMAGE_PIXELS = 20_000_000;
 
