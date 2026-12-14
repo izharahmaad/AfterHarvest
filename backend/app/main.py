@@ -29,6 +29,7 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.cors_origins,
@@ -48,6 +49,7 @@ def root():
         "docs": "/docs",
         "health": "/api/health",
     }
+
 
 @app.get("/api/health")
 def health():
