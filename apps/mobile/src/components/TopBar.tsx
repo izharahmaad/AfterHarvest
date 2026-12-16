@@ -59,6 +59,7 @@ export default function TopBar({
           </View>
         )}
 
+
         <View style={s.copy}>
           <Text
             numberOfLines={1}
