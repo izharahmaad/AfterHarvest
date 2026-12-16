@@ -14,7 +14,6 @@ import {
   shadow,
 } from '../theme/tokens';
 
-
 type Props = {
   title: string;
   subtitle?: string;
@@ -58,7 +57,6 @@ export default function TopBar({
             />
           </View>
         )}
-
 
         <View style={s.copy}>
           <Text
@@ -148,6 +146,5 @@ const s = StyleSheet.create({
   },
   pressed: {
     opacity: 0.7,
-
   },
 });
