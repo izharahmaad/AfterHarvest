@@ -7,6 +7,7 @@ import {
 } from 'react-native';
 import {Ionicons} from '@expo/vector-icons';
 
+
 import {
   colors,
   layout,
@@ -74,6 +75,7 @@ export default function BottomNav({
     </View>
   );
 }
+
 
 const s = StyleSheet.create({
   container: {
