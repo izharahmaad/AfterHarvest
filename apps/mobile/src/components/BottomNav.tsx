@@ -14,6 +14,7 @@ import {
   shadow,
 } from '../theme/tokens';
 
+
 type NavItem = {
   name: string;
   label: string;
@@ -74,6 +75,7 @@ export default function BottomNav({
     </View>
   );
 }
+
 
 
 const s = StyleSheet.create({
