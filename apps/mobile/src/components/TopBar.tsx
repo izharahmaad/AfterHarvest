@@ -22,7 +22,6 @@ type Props = {
   right?: React.ReactNode;
 };
 
-
 export default function TopBar({
   title,
   subtitle,
