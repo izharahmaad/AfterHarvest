@@ -15,7 +15,6 @@ import {
 } from '../theme/tokens';
 
 
-
 type Props = {
   title: string;
   subtitle?: string;
@@ -149,5 +148,6 @@ const s = StyleSheet.create({
   },
   pressed: {
     opacity: 0.7,
+
   },
 });
