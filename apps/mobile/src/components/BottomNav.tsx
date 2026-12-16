@@ -28,6 +28,7 @@ type Props = {
   onChange: (id: string) => void;
 };
 
+
 export default function BottomNav({
   activeId,
   items,
