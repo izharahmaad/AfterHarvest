@@ -81,6 +81,7 @@ export default function TopBar({
   );
 }
 
+
 const s = StyleSheet.create({
   container: {
     flexDirection: 'row',
@@ -125,6 +126,7 @@ const s = StyleSheet.create({
     flex: 1,
     minWidth: 0,
   },
+
   title: {
     color: colors.ink,
     fontSize: 15,
