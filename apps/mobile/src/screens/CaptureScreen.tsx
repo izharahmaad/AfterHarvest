@@ -55,7 +55,6 @@ type StoragePreset = {
 
 const MAX_IMAGE_BYTES = 5 * 1024 * 1024;
 const MAX_IMAGE_PIXELS = 20_000_000;
-
 const SUPPORTED_MIME_TYPES = new Set([
   'image/jpeg',
   'image/jpg',
@@ -83,6 +82,7 @@ const PACKAGING_OPTIONS: PackagingOption[] = [
     icon: 'leaf-outline',
   },
 ];
+
 
 const STORAGE_PRESETS: StoragePreset[] = [
   {
