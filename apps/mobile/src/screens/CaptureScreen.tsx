@@ -62,7 +62,6 @@ const SUPPORTED_MIME_TYPES = new Set([
   'image/png',
   'image/webp',
 ]);
-
 const PACKAGING_OPTIONS: PackagingOption[] = [
   {
     value: 'open_crate',
