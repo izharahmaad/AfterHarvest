@@ -38,5 +38,4 @@ class Settings(BaseSettings):
         env_file = ".env"
 
 settings = Settings()
-
 settings.upload_dir.mkdir(parents=True, exist_ok=True)
