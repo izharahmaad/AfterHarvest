@@ -38,9 +38,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-
 app.include_router(router)
-
 
 @app.get("/")
 def root():
@@ -49,7 +47,6 @@ def root():
         "docs": "/docs",
         "health": "/api/health",
     }
-
 
 @app.get("/api/health")
 def health():
