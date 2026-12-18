@@ -84,7 +84,6 @@ const PACKAGING_OPTIONS: PackagingOption[] = [
 ];
 
 
-
 const STORAGE_PRESETS: StoragePreset[] = [
   {
     id: 'room',
@@ -111,7 +110,6 @@ const STORAGE_PRESETS: StoragePreset[] = [
     icon: 'car-outline',
   },
 ];
-
 
 const FIELDS: Array<{
   key: NumericField;
