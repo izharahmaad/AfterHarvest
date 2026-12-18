@@ -34,11 +34,12 @@ class Settings(BaseSettings):
         "http://192.168.0.182:19006",
     ]
 
+
+
     class Config:
         env_file = ".env"
         
 
 settings = Settings()
-
 
 settings.upload_dir.mkdir(parents=True, exist_ok=True)
