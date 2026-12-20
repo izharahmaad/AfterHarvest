@@ -13,6 +13,7 @@ import {
 import {Ionicons} from '@expo/vector-icons';
 import * as Clipboard from 'expo-clipboard';
 
+
 import TopBar from '../components/TopBar';
 import {
   colors,
@@ -27,11 +28,14 @@ type Props = {
   onHistory: () => void;
 };
 
+
 type IconName = React.ComponentProps<typeof Ionicons>['name'];
+
 
 type StoragePreset = {
   id: string;
   title: string;
+
   temperature: string;
   humidity: string;
   days: string;
@@ -46,13 +50,8 @@ type StorageTip = {
 
 type RiskLevel = 'low' | 'moderate' | 'high';
 
-type RiskResult = {
-  level: RiskLevel;
-  label: string;
-  color: string;
-  background: string;
-  message: string;
-};
+
+
 
 const SUPPORT_EMAIL = 'support@afterharvest.app';
 
