@@ -59,6 +59,7 @@ type RiskResult = {
 };
 
 
+
 const SUPPORT_EMAIL = 'support@afterharvest.app';
 
 const STORAGE_PRESETS: StoragePreset[] = [
