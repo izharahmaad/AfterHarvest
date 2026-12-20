@@ -28,6 +28,7 @@ type Props = {
   onHistory: () => void;
 };
 
+
 type IconName = React.ComponentProps<typeof Ionicons>['name'];
 
 type StoragePreset = {
