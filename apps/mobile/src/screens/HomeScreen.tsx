@@ -35,7 +35,6 @@ type IconName = React.ComponentProps<typeof Ionicons>['name'];
 type StoragePreset = {
   id: string;
   title: string;
-
   temperature: string;
   humidity: string;
   days: string;
@@ -57,7 +56,6 @@ type RiskResult = {
   background: string;
   message: string;
 };
-
 
 const SUPPORT_EMAIL = 'support@afterharvest.app';
 
