@@ -361,7 +361,7 @@ export default function ResultScreen({
     }
   }
 
-
+  
   async function shareResult() {
     if (sharing) return;
 
@@ -382,7 +382,6 @@ export default function ResultScreen({
     }
   }
 
-  
   function toggleAction(item: string) {
     setCompletedActions(previous => ({
       ...previous,
