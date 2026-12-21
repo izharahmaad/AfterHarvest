@@ -292,13 +292,12 @@ export default function ResultScreen({
     setCompletedActions({});
   }, [result.assessment_id, result.created_at]);
 
-
+  
   const factors = useMemo(() => {
     if (!Array.isArray(result.contributing_factors)) {
       return [];
     }
 
-    
     return [...result.contributing_factors]
       .filter(
         factor =>
