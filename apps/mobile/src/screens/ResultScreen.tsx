@@ -341,7 +341,7 @@ export default function ResultScreen({
     'This is educational decision support, not food-safety certification.',
   ].join('\n');
 
-
+  
   async function copyResultSummary() {
     try {
       await Clipboard.setStringAsync(resultSummary);
@@ -361,7 +361,6 @@ export default function ResultScreen({
     }
   }
 
-  
   async function shareResult() {
     if (sharing) return;
 
