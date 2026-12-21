@@ -382,7 +382,7 @@ export default function ResultScreen({
     }
   }
 
-
+  
   function toggleAction(item: string) {
     setCompletedActions(previous => ({
       ...previous,
@@ -390,7 +390,6 @@ export default function ResultScreen({
     }));
   }
 
-  
   return (
     <View style={s.screen}>
       <TopBar
