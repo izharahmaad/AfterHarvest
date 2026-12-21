@@ -292,10 +292,12 @@ export default function ResultScreen({
     setCompletedActions({});
   }, [result.assessment_id, result.created_at]);
 
+
   const factors = useMemo(() => {
     if (!Array.isArray(result.contributing_factors)) {
       return [];
     }
+
 
     return [...result.contributing_factors]
       .filter(
@@ -311,6 +313,7 @@ export default function ResultScreen({
       );
   }, [result.contributing_factors]);
 
+  
   const topFactors = factors.slice(0, 3);
   const recommendation = getRecommendation(result.recommendation);
   const produceName = getProduceName(result.produce_type);
