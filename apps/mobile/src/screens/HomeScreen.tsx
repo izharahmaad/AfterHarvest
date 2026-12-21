@@ -50,7 +50,13 @@ type StorageTip = {
 
 type RiskLevel = 'low' | 'moderate' | 'high';
 
-
+type RiskResult = {
+  level: RiskLevel;
+  label: string;
+  color: string;
+  background: string;
+  message: string;
+};
 
 
 const SUPPORT_EMAIL = 'support@afterharvest.app';
