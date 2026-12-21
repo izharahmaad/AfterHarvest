@@ -13,6 +13,7 @@ import {
 import {Ionicons} from '@expo/vector-icons';
 import * as Clipboard from 'expo-clipboard';
 
+
 import TopBar from '../components/TopBar';
 import {
   colors,
