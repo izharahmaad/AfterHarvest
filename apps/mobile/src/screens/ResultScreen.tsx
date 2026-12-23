@@ -443,7 +443,6 @@ export default function ResultScreen({
           </Text>
         </View>
 
-
         <View style={s.hero}>
           <View style={s.heroOrb} />
 
