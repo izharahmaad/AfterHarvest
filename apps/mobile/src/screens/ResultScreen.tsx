@@ -326,7 +326,7 @@ export default function ResultScreen({
     (completedCount / status.checklist.length) * 100,
   );
 
-
+  
   const resultSummary = [
     `AfterHarvest ${produceName.toLowerCase()} assessment`,
     `Quality state: ${status.label}`,
@@ -341,7 +341,6 @@ export default function ResultScreen({
     'This is educational decision support, not food-safety certification.',
   ].join('\n');
 
-  
   async function copyResultSummary() {
     try {
       await Clipboard.setStringAsync(resultSummary);
