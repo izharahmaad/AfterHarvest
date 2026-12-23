@@ -311,6 +311,7 @@ export default function ResultScreen({
       );
   }, [result.contributing_factors]);
 
+
   const topFactors = factors.slice(0, 3);
   const recommendation = getRecommendation(result.recommendation);
   const produceName = getProduceName(result.produce_type);
@@ -324,6 +325,7 @@ export default function ResultScreen({
   const checklistProgress = Math.round(
     (completedCount / status.checklist.length) * 100,
   );
+
 
   const resultSummary = [
     `AfterHarvest ${produceName.toLowerCase()} assessment`,
@@ -339,6 +341,7 @@ export default function ResultScreen({
     'This is educational decision support, not food-safety certification.',
   ].join('\n');
 
+  
   async function copyResultSummary() {
     try {
       await Clipboard.setStringAsync(resultSummary);
