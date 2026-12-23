@@ -390,7 +390,7 @@ export default function ResultScreen({
     }));
   }
 
-
+  
   return (
     <View style={s.screen}>
       <TopBar
@@ -419,7 +419,6 @@ export default function ResultScreen({
           ]}
         />
       </View>
-
 
       <ScrollView
         style={s.scroll}
