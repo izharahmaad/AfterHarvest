@@ -506,7 +506,6 @@ export default function ResultScreen({
           </View>
         </View>
 
-
         <View style={s.scoreCard}>
           <View style={s.scoreHeader}>
             <View
