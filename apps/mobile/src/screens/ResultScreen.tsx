@@ -876,7 +876,6 @@ export default function ResultScreen({
             </Text>
           </View>
 
-
           <Text style={s.noticeText}>
             {isDemo
               ? 'This demo validates the uploaded image but does not analyze it with a trained AI model. It does not predict remaining shelf life or provide a measured probability of freshness.'
