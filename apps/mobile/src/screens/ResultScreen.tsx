@@ -311,7 +311,6 @@ export default function ResultScreen({
       );
   }, [result.contributing_factors]);
 
-  
   const topFactors = factors.slice(0, 3);
   const recommendation = getRecommendation(result.recommendation);
   const produceName = getProduceName(result.produce_type);
@@ -325,6 +324,7 @@ export default function ResultScreen({
   const checklistProgress = Math.round(
     (completedCount / status.checklist.length) * 100,
   );
+
 
   const resultSummary = [
     `AfterHarvest ${produceName.toLowerCase()} assessment`,
@@ -358,6 +358,7 @@ export default function ResultScreen({
       );
     }
   }
+
 
   async function shareResult() {
     if (sharing) return;
@@ -403,6 +404,7 @@ export default function ResultScreen({
         }
       />
 
+
       <View style={s.progressRail}>
         <View
           style={[
@@ -436,6 +438,7 @@ export default function ResultScreen({
             together.
           </Text>
         </View>
+
 
         <View style={s.hero}>
           <View style={s.heroOrb} />
@@ -481,6 +484,7 @@ export default function ResultScreen({
             </View>
           </View>
 
+
           <View style={s.heroProgress}>
             <View
               style={[
@@ -502,6 +506,7 @@ export default function ResultScreen({
           </View>
         </View>
 
+
         <View style={s.scoreCard}>
           <View style={s.scoreHeader}>
             <View
@@ -522,6 +527,7 @@ export default function ResultScreen({
               </Text>
             </View>
 
+
             <Text style={s.scoreCaption}>
               {isDemo
                 ? 'Illustrative quality score'
@@ -535,6 +541,7 @@ export default function ResultScreen({
             </Text>
             <Text style={s.scoreMaximum}>/100</Text>
           </View>
+
 
           <View style={s.scoreTrack}>
             <View
@@ -560,6 +567,7 @@ export default function ResultScreen({
               color={colors.primary}
             />
 
+
             <View style={s.interpretationCopy}>
               <Text style={s.interpretationTitle}>
                 {interpretation.title}
@@ -574,6 +582,7 @@ export default function ResultScreen({
         <View style={s.actionCard}>
           <View style={s.sectionHeader}>
             <IconTile name="arrow-forward" />
+
 
             <View style={s.sectionCopy}>
               <Text
@@ -595,6 +604,7 @@ export default function ResultScreen({
               size={15}
               color={colors.primary}
             />
+
 
             <Text style={s.recommendationText}>
               {recommendation}
@@ -624,6 +634,7 @@ export default function ResultScreen({
             </View>
           </View>
 
+
           <View style={s.checklistProgress}>
             <View
               style={[
@@ -636,6 +647,7 @@ export default function ResultScreen({
           <View style={s.checklistList}>
             {status.checklist.map(item => {
               const completed = Boolean(completedActions[item]);
+
 
               return (
                 <Pressable
@@ -674,6 +686,7 @@ export default function ResultScreen({
               );
             })}
           </View>
+
 
           <Text style={s.checklistNote}>
             This checklist is local guidance for this assessment and
@@ -742,6 +755,7 @@ export default function ResultScreen({
             </View>
           )}
 
+
           <View style={s.factorNotice}>
             <Text style={s.factorNoticeText}>
               {isDemo
@@ -755,6 +769,7 @@ export default function ResultScreen({
           <View style={s.card}>
             <View style={s.sectionHeader}>
               <IconTile name="star-outline" />
+
 
               <View style={s.sectionCopy}>
                 <Text
@@ -792,6 +807,7 @@ export default function ResultScreen({
           </View>
         ) : null}
 
+
         <View style={s.card}>
           <Text
             accessibilityRole="header"
@@ -822,6 +838,7 @@ export default function ResultScreen({
               icon="pulse-outline"
             />
 
+
             <View style={s.detailDivider} />
 
             <DetailRow
@@ -844,6 +861,7 @@ export default function ResultScreen({
           </View>
         </View>
 
+
         <View style={s.notice}>
           <View style={s.noticeHeader}>
             <IconTile
@@ -858,6 +876,7 @@ export default function ResultScreen({
             </Text>
           </View>
 
+
           <Text style={s.noticeText}>
             {isDemo
               ? 'This demo validates the uploaded image but does not analyze it with a trained AI model. It does not predict remaining shelf life or provide a measured probability of freshness.'
@@ -871,6 +890,7 @@ export default function ResultScreen({
             to decide whether food is safe to eat.
           </Text>
         </View>
+
 
         <View style={s.exportRow}>
           <Pressable
@@ -888,6 +908,7 @@ export default function ResultScreen({
               size={17}
               color={copied ? colors.success : colors.primary}
             />
+
             <Text
               style={[
                 s.copyButtonText,
@@ -919,6 +940,7 @@ export default function ResultScreen({
             </Text>
           </Pressable>
         </View>
+
 
         <Pressable
           accessibilityRole="button"
