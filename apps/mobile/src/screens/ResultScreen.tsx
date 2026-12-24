@@ -891,7 +891,6 @@ export default function ResultScreen({
           </Text>
         </View>
 
-
         <View style={s.exportRow}>
           <Pressable
             accessibilityRole="button"
