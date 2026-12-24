@@ -542,7 +542,6 @@ export default function ResultScreen({
             <Text style={s.scoreMaximum}>/100</Text>
           </View>
 
-
           <View style={s.scoreTrack}>
             <View
               style={[
