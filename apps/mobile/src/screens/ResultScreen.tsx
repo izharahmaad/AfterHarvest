@@ -908,7 +908,6 @@ export default function ResultScreen({
               size={17}
               color={copied ? colors.success : colors.primary}
             />
-            
             <Text
               style={[
                 s.copyButtonText,
