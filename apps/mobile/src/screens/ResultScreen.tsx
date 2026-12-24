@@ -838,7 +838,6 @@ export default function ResultScreen({
               icon="pulse-outline"
             />
 
-
             <View style={s.detailDivider} />
 
             <DetailRow
