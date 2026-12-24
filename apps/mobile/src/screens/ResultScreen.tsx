@@ -770,7 +770,6 @@ export default function ResultScreen({
             <View style={s.sectionHeader}>
               <IconTile name="star-outline" />
 
-
               <View style={s.sectionCopy}>
                 <Text
                   accessibilityRole="header"
