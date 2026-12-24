@@ -755,7 +755,6 @@ export default function ResultScreen({
             </View>
           )}
 
-
           <View style={s.factorNotice}>
             <Text style={s.factorNoticeText}>
               {isDemo
