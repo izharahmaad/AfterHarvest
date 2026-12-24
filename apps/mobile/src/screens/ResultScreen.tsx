@@ -325,7 +325,7 @@ export default function ResultScreen({
     (completedCount / status.checklist.length) * 100,
   );
 
-
+  
   const resultSummary = [
     `AfterHarvest ${produceName.toLowerCase()} assessment`,
     `Quality state: ${status.label}`,
@@ -359,7 +359,6 @@ export default function ResultScreen({
     }
   }
 
-  
   async function shareResult() {
     if (sharing) return;
 
