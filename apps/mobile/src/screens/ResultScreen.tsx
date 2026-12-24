@@ -861,7 +861,6 @@ export default function ResultScreen({
           </View>
         </View>
 
-
         <View style={s.notice}>
           <View style={s.noticeHeader}>
             <IconTile
