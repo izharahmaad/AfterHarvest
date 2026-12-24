@@ -634,7 +634,6 @@ export default function ResultScreen({
             </View>
           </View>
 
-
           <View style={s.checklistProgress}>
             <View
               style={[
