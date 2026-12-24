@@ -605,7 +605,6 @@ export default function ResultScreen({
               color={colors.primary}
             />
 
-
             <Text style={s.recommendationText}>
               {recommendation}
             </Text>
