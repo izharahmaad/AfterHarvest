@@ -527,7 +527,6 @@ export default function ResultScreen({
               </Text>
             </View>
 
-
             <Text style={s.scoreCaption}>
               {isDemo
                 ? 'Illustrative quality score'
