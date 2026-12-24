@@ -311,7 +311,7 @@ export default function ResultScreen({
       );
   }, [result.contributing_factors]);
 
-
+  
   const topFactors = factors.slice(0, 3);
   const recommendation = getRecommendation(result.recommendation);
   const produceName = getProduceName(result.produce_type);
