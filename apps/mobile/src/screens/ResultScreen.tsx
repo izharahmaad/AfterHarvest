@@ -567,7 +567,6 @@ export default function ResultScreen({
               color={colors.primary}
             />
 
-
             <View style={s.interpretationCopy}>
               <Text style={s.interpretationTitle}>
                 {interpretation.title}
