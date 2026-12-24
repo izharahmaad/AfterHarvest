@@ -648,7 +648,7 @@ export default function ResultScreen({
             {status.checklist.map(item => {
               const completed = Boolean(completedActions[item]);
 
-
+              
               return (
                 <Pressable
                   key={item}
@@ -686,7 +686,6 @@ export default function ResultScreen({
               );
             })}
           </View>
-
 
           <Text style={s.checklistNote}>
             This checklist is local guidance for this assessment and
