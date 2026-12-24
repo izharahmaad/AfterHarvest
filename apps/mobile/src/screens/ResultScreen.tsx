@@ -648,7 +648,6 @@ export default function ResultScreen({
             {status.checklist.map(item => {
               const completed = Boolean(completedActions[item]);
 
-              
               return (
                 <Pressable
                   key={item}
