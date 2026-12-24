@@ -807,7 +807,6 @@ export default function ResultScreen({
           </View>
         ) : null}
 
-
         <View style={s.card}>
           <Text
             accessibilityRole="header"
