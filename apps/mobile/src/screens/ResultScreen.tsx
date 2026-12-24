@@ -583,7 +583,6 @@ export default function ResultScreen({
           <View style={s.sectionHeader}>
             <IconTile name="arrow-forward" />
 
-
             <View style={s.sectionCopy}>
               <Text
                 accessibilityRole="header"
