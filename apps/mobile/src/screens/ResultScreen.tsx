@@ -359,7 +359,7 @@ export default function ResultScreen({
     }
   }
 
-
+  
   async function shareResult() {
     if (sharing) return;
 
@@ -404,7 +404,6 @@ export default function ResultScreen({
         }
       />
 
-
       <View style={s.progressRail}>
         <View
           style={[
@@ -438,7 +437,6 @@ export default function ResultScreen({
             together.
           </Text>
         </View>
-
 
         <View style={s.hero}>
           <View style={s.heroOrb} />
