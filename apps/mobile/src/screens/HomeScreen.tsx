@@ -23,14 +23,12 @@ import {
   typography,
 } from '../theme/tokens';
 
-
 type Props = {
   onCapture: () => void;
   onHistory: () => void;
 };
 
 type IconName = React.ComponentProps<typeof Ionicons>['name'];
-
 
 type StoragePreset = {
   id: string;
