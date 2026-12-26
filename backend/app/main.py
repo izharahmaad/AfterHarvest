@@ -1,9 +1,7 @@
 ﻿from contextlib import asynccontextmanager
 
-
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-
 from backend.app.api.routes import router
 from backend.app.config import settings
 from backend.app.database import Base, engine
@@ -12,9 +10,7 @@ from backend.app.database import Base, engine
 async def lifespan(app: FastAPI):
     Base.metadata.create_all(bind=engine)
 
-
     print("Backend started in demo mode.")
-
 
     yield
 
