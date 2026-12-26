@@ -50,8 +50,7 @@ def root():
         "docs": "/docs",
         "health": "/api/health",
     }
-
-
+    
 
 @app.get("/api/health")
 def health():
