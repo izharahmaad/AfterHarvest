@@ -9,8 +9,6 @@ from backend.app.api.routes import router
 from backend.app.config import settings
 from backend.app.database import Base, engine
 
-
-
 @asynccontextmanager
 
 async def lifespan(app: FastAPI):
