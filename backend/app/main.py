@@ -1,5 +1,6 @@
 ﻿from contextlib import asynccontextmanager
 
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from backend.app.api.routes import router
@@ -28,7 +29,6 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-
 app.include_router(router)
 
 @app.get("/")
@@ -38,7 +38,6 @@ def root():
         "docs": "/docs",
         "health": "/api/health",
     }
-
 
 @app.get("/api/health")
 def health():
