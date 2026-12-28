@@ -23,7 +23,6 @@ async def lifespan(app: FastAPI):
 
 
 
-
 app = FastAPI(
 
 
