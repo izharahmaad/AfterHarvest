@@ -16,6 +16,7 @@ async def lifespan(app: FastAPI):
 
     print("Backend started in demo mode.")
 
+
     yield
 
 
@@ -36,7 +37,9 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+
 app.include_router(router)
+
 
 @app.get("/")
 
@@ -47,6 +50,7 @@ def root():
         "docs": "/docs",
         "health": "/api/health",
     }
+
 
 @app.get("/api/health")
 def health():
