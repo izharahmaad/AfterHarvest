@@ -46,6 +46,7 @@ app.include_router(router)
 def root():
     return {
 
+
         "message": "AfterHarvest API is running",
         "docs": "/docs",
         "health": "/api/health",
