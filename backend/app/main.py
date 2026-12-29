@@ -48,6 +48,7 @@ def root():
     return {
 
 
+
         "message": "AfterHarvest API is running",
         "docs": "/docs",
         "health": "/api/health",
