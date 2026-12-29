@@ -25,6 +25,8 @@ class Settings(BaseSettings):
     }
 
 
+
+
     model_path: Path = BACKEND_DIR / "app" / "ml" / "model.pt"
     labels_path: Path = BACKEND_DIR / "app" / "ml" / "labels.json"
 
