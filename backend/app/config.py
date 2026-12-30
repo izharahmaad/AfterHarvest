@@ -30,8 +30,6 @@ class Settings(BaseSettings):
 
 
 
-
-
     cors_origins: list[str] = [
         "http://localhost:8081",
         "http://localhost:19006",
