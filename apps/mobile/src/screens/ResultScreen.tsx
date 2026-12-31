@@ -22,8 +22,6 @@ import {
 import type {Assessment} from '../types/assessment';
 
 
-
-
 type Props = {
   result: Assessment;
   onNew: () => void;
