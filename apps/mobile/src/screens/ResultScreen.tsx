@@ -275,7 +275,6 @@ export default function ResultScreen({
   const {width} = useWindowDimensions();
   const narrow = width < layout.narrowBreakpoint;
   const tablet = width >= layout.tabletBreakpoint;
-
   const [sharing, setSharing] = useState(false);
   const [copied, setCopied] = useState(false);
   const [completedActions, setCompletedActions] = useState<
@@ -287,7 +286,6 @@ export default function ResultScreen({
   const confidence = displayScore(result.confidence);
   const status = getStatus(result.quality_state);
   const interpretation = getInterpretation(score);
-
   useEffect(() => {
     setCompletedActions({});
   }, [result.assessment_id, result.created_at]);
@@ -324,7 +322,6 @@ export default function ResultScreen({
   const checklistProgress = Math.round(
     (completedCount / status.checklist.length) * 100,
   );
-
   const resultSummary = [
     `AfterHarvest ${produceName.toLowerCase()} assessment`,
     `Quality state: ${status.label}`,
