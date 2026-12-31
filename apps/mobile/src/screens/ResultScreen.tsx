@@ -318,7 +318,6 @@ export default function ResultScreen({
   const completedCount = status.checklist.filter(
     item => completedActions[item],
   ).length;
-
   const checklistProgress = Math.round(
     (completedCount / status.checklist.length) * 100,
   );
