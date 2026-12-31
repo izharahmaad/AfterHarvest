@@ -14,7 +14,6 @@ import * as Clipboard from 'expo-clipboard';
 import TopBar from '../components/TopBar';
 import {
 
-
   
   colors,
   layout,
