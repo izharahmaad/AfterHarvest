@@ -8,6 +8,8 @@ import {
   Text,
   useWindowDimensions,
   View,
+
+  
 } from 'react-native';
 import {Ionicons} from '@expo/vector-icons';
 import * as Clipboard from 'expo-clipboard';
