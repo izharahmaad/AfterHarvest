@@ -84,8 +84,6 @@ const STORAGE_PRESETS: StoragePreset[] = [
   },
 ];
 
-
-
 const STORAGE_TIPS: StorageTip[] = [
   {
     title: 'Keep tomatoes dry',
