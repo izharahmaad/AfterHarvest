@@ -124,7 +124,6 @@ const READINESS_ITEMS = [
 ];
 
 
-
 const STEPS = [
   {
     number: '01',
