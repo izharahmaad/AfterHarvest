@@ -144,7 +144,6 @@ const STEPS = [
   },
 ];
 
-
 const DAILY_CHECKLIST = [
   'Remove damaged or soft tomatoes',
   'Check storage temperature',
