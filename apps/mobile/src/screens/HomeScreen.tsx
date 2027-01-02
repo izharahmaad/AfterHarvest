@@ -105,7 +105,6 @@ const STORAGE_TIPS: StorageTip[] = [
   },
 ];
 
-
 const READINESS_ITEMS = [
   {
     title: 'Clear tomato photo',
