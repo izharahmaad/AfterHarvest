@@ -151,7 +151,6 @@ const DAILY_CHECKLIST = [
   'Keep produce dry and clean',
 ];
 
-
 const RISK_RESULTS: Record<
   RiskLevel,
   Omit<RiskResult, 'level' | 'message'>
