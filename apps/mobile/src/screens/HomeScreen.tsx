@@ -23,7 +23,6 @@ import {
   typography,
 } from '../theme/tokens';
 
-
 type Props = {
   onCapture: () => void;
   onHistory: () => void;
