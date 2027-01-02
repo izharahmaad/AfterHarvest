@@ -55,6 +55,7 @@ type RiskResult = {
   message: string;
 };
 
+
 const SUPPORT_EMAIL = 'support@afterharvest.app';
 
 const STORAGE_PRESETS: StoragePreset[] = [
@@ -84,6 +85,8 @@ const STORAGE_PRESETS: StoragePreset[] = [
   },
 ];
 
+
+
 const STORAGE_TIPS: StorageTip[] = [
   {
     title: 'Keep tomatoes dry',
@@ -105,6 +108,8 @@ const STORAGE_TIPS: StorageTip[] = [
   },
 ];
 
+
+
 const READINESS_ITEMS = [
   {
     title: 'Clear tomato photo',
@@ -122,6 +127,8 @@ const READINESS_ITEMS = [
     icon: 'cube-outline' as IconName,
   },
 ];
+
+
 
 const STEPS = [
   {
@@ -144,12 +151,16 @@ const STEPS = [
   },
 ];
 
+
+
 const DAILY_CHECKLIST = [
   'Remove damaged or soft tomatoes',
   'Check storage temperature',
   'Confirm packaging ventilation',
   'Keep produce dry and clean',
 ];
+
+
 
 const RISK_RESULTS: Record<
   RiskLevel,
