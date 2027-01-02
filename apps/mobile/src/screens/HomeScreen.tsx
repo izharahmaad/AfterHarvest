@@ -82,7 +82,6 @@ const STORAGE_PRESETS: StoragePreset[] = [
   },
 ];
 
-
 const STORAGE_TIPS: StorageTip[] = [
   {
     title: 'Keep tomatoes dry',
@@ -103,7 +102,6 @@ const STORAGE_TIPS: StorageTip[] = [
     icon: 'eye-outline',
   },
 ];
-
 
 const READINESS_ITEMS = [
   {
