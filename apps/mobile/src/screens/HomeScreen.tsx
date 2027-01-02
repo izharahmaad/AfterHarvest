@@ -152,7 +152,6 @@ const DAILY_CHECKLIST = [
 ];
 
 
-
 const RISK_RESULTS: Record<
   RiskLevel,
   Omit<RiskResult, 'level' | 'message'>
